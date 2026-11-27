@@ -1,7 +1,7 @@
 const portfolio = {
     "tema": {
         "corPrimaria": "#2563eb",
-        "corFundo": "#0f172a",
+        "corFundo": "#01040c",
         "corCard": "#1e293b",
         "corTexto": "#f8fafc"
     },
@@ -9,7 +9,7 @@ const portfolio = {
         "nome": "Seu Nome Aqui",
         "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
         "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
-        "foto": "./assets/avatar-placeholder.png",
+        "foto": "./assets/minha-foto.png",
         "links": [
             {
                 "rotulo": "GitHub",
