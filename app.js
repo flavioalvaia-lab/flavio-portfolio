@@ -13,11 +13,7 @@ const portfolio = {
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com"
-            },
-            {
-                "rotulo": "LinkedIn",
-                "url": "https://linkedin.com"
+                "url": "https://github.com/guilhermecosta21-dev"
             }
         ]
     },
