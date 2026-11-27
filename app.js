@@ -6,9 +6,9 @@ const portfolio = {
         "corTexto": "#f8fafc"
     },
     "perfil": {
-        "nome": "Seu Nome Aqui",
-        "cargo": "Estudante de Tecnologia | Desenvolvedor(a)",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias e construir projetos práticos.",
+        "nome": "Guilherme Cavalcante Costa",
+        "cargo": "Estudante de Tecnologia | Desenvolvedor",
+        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias, construir projetos práticos e modificar games.",
         "foto": "./assets/minha-foto.png",
         "links": [
             {
@@ -26,7 +26,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Escreva aqui um parágrafo contando sua trajetória, interesses e o que você busca na área de tecnologia."
+            "conteudo": "Desde pequeno fui facinado por tecnologia e saber como as o mundo da internet/computadores funcionavam internamente. Agora busco construir sistemas que possam auxiliar pessoas no dia a dia."
         },
         {
             "id": "habilidades",
