@@ -1,19 +1,19 @@
 const portfolio = {
     "tema": {
-        "corPrimaria": "#2563eb",
+        "corPrimaria": "#008000",
         "corFundo": "#01040c",
         "corCard": "#1e293b",
         "corTexto": "#f8fafc"
     },
     "perfil": {
-        "nome": "Guilherme Cavalcante Costa",
+        "nome": "Flávio Chaves Alvaia",
         "cargo": "Estudante de Tecnologia | Desenvolvedor",
-        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias, construir projetos práticos e modificar games.",
-        "foto": "./assets/minha-foto.png",
+        "resumo": "Apaixonado por resolver problemas com código, aprender novas tecnologias principalmente o estudo das IAs.",
+        "foto": "./assets/avatar-placeholder.png",
         "links": [
             {
                 "rotulo": "GitHub",
-                "url": "https://github.com/guilhermecosta21-dev"
+                "url": "https://github.com/flavioalvaia-lab"
             }
         ]
     },
@@ -22,7 +22,7 @@ const portfolio = {
             "id": "sobre",
             "titulo": "Sobre mim",
             "tipo": "texto",
-            "conteudo": "Desde pequeno fui facinado por tecnologia e saber como as o mundo da internet/computadores funcionavam internamente. Agora busco construir sistemas que possam auxiliar pessoas no dia a dia."
+            "conteudo": "Busco construir sistemas que possam auxiliar pessoas no dia a dia."
         },
         {
             "id": "habilidades",
